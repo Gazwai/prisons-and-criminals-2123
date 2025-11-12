@@ -1,0 +1,14 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Prisons</h1>
+
+<div id="prisons">
+  <% @prisons.each do |prison| %>
+    <%= render prison %>
+    <p>
+      <%= link_to "Show this prison", prison %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New prison", new_prison_path %>
